@@ -4,7 +4,7 @@ _Written for Hyrax v3.1.0_
 
 ## Configurations in Initializer
 
-There are several adjustments that need to be made to `/config/initializers/hyrax.rb` as compared to the generated initializer in Hyrax at `/lib/generators/hyrax/templates/config/initializers/hyrax.rb`.  Specifically, the following configs are expected to be set as specified below.
+There are several adjustments that need to be made to `/config/initializers/hyrax.rb` as compared to the generated initializer in Hyrax at `/lib/generators/hyrax/templates/config/initializers/hyrax.rb`.  Specifically, the following configs are expected to be set as shown below.
 
 ```
   config.collection_model = "Hyrax::PcdmCollection"
