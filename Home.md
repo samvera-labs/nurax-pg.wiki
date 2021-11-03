@@ -1,3 +1,5 @@
+_Written for Hyrax v3.1.0_
+
 # Setting up a Hyrax app with postgres adapter
 
 ## Configurations in Initializer
