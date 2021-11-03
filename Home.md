@@ -12,7 +12,7 @@ There are several adjustments that need to be made to `/config/initializers/hyra
   config.index_adapter = :solr_index
 ```
 
-Additionally, custom queries need to be registered.  These are specified after the end of the `Hyrax.config` block.
+Additionally, custom queries need to be registered.  Place these after the end of the `Hyrax.config` block.
 
 ```
 custom_queries = [Hyrax::CustomQueries::Navigators::CollectionMembers,
@@ -31,7 +31,7 @@ custom_queries.each do |handler|
 end
 ```
 
-You will need to configure the `solr_config_path` for ActiveFedora::SolrService.  At the time of this writing, ActiveFedora is still used in some circumstances to read from Solr.  This goes after the `Hyrax.config` block as well.
+You will need to configure the `solr_config_path` for `ActiveFedora::SolrService`.  At the time of this writing, ActiveFedora is still used in some circumstances to read from Solr.  Place this after the end of the `Hyrax.config` block as well.
 
 ```
 ActiveFedora.init(solr_config_path: Rails.root.join('config','solr.yml'))
